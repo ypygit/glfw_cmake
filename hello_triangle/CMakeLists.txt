@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.21)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_CXX_STANDARD 11)
 
-project(glfw_baes)
+project(hello_triangle)
 
 include_directories(${CMAKE_SOURCE_DIR}/glad/include)
 
