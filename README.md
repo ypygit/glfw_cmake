@@ -1,1 +1,1 @@
-# glfw_cmake
+opengl base glfw glad in ubuntu.
