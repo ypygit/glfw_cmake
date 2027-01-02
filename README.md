@@ -1,1 +1,1 @@
-opengl base glfw glad in ubuntu.
+opengl base glfw & glad in ubuntu.
